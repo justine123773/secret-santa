@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="robots" content="noindex, nofollow">
+
+<title>Raphael à son prime </title>
+
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+background-color: black;
+width: 100vw;
+height: 100vh;
+height: 100dvh;
+display: flex;
+justify-content: center;
+align-items: center;
+overflow: hidden;
+}
+
+img {
+width: 100vw;
+height: 100vh;
+height: 100dvh;
+object-fit: contain;
+display: block;
+}
+</style>
+</head>
+
+<body>
+
+<img id="photo" alt="">
+
+<script>
+const photos = [
+"photos/photo1.jpg",
+"photos/photo2.jpg",
+"photos/photo3.jpg",
+"photos/photo4.jpg",
+"photos/photo5.jpg",
+"photos/photo6.jpg",
+"photos/photo7.jpg",
+"photos/photo8.jpg",
+"photos/photo9.jpg",
+"photos/photo10.jpg"
+];
+
+const aleatoire = Math.floor(Math.random() * photos.length);
+
+document.getElementById("photo").src = photos[aleatoire];
+</script>
+
+</body>
+</html>
